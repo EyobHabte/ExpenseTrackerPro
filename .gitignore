@@ -1,0 +1,11 @@
+# Visual Studio folders
+.vs/
+bin/
+obj/
+
+# Database files
+*.mdf
+*.ldf
+
+# macOS
+.DS_Store
